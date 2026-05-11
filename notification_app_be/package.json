@@ -1,0 +1,27 @@
+{
+  "name": "notification-app-be",
+  "version": "1.0.0",
+  "description": "Campus Notifications Microservice — Placements, Events, Results",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "priority": "node priority_inbox.js"
+  },
+  "keywords": [
+    "notifications",
+    "campus",
+    "microservice",
+    "express",
+    "jwt"
+  ],
+  "author": "Utkarsh Singh",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.7.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.0",
+    "express": "^4.21.0",
+    "uuid": "^9.0.0"
+  }
+}
